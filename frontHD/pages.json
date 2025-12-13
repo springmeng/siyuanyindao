@@ -1,0 +1,320 @@
+{
+	"pages": [{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "寺院引导系统"
+			}
+		}, {
+			"path": "pages/cart/index",
+			"style": {
+				"navigationBarTitleText": "购物车",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/order/index",
+			"style": {
+				"navigationBarTitleText": "订单",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/my/index",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": false
+			}	
+		}, {
+			"path": "pages/my_edit/index",
+			"style": {
+				"navigationBarTitleText": "个人信息",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/register/index",
+			"style": {
+				"navigationBarTitleText": "注册",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"enablePullDownRefresh": false
+			}			
+		}, {
+			"path": "pages/siyuan_detail/index",
+			"style": {
+				"navigationBarTitleText": "寺院介绍",
+				"enablePullDownRefresh": false
+			}			
+		}, {
+			"path": "pages/siyuan_gonggao_detail/index",
+			"style": {
+				"navigationBarTitleText": "公告详情",
+				"enablePullDownRefresh": false
+			}			
+		}, {
+			"path": "pages/zhuchi_list/index",
+			"style": {
+				"navigationBarTitleText": "法师列表",
+				"enablePullDownRefresh": true
+			}			
+		}, {
+			"path": "pages/zhuchi_detail/index",
+			"style": {
+				"navigationBarTitleText": "法师详情",
+				"enablePullDownRefresh": false
+			}			
+		}, {
+			"path": "pages/shiji_list/index",
+			"style": {
+				"navigationBarTitleText": "事迹列表",
+				"enablePullDownRefresh": true
+			}			
+		}, {
+			"path": "pages/shiji_detail/index",
+			"style": {
+				"navigationBarTitleText": "事迹详情",
+				"enablePullDownRefresh": false
+			}			
+		}, {
+			"path": "pages/xiangce_list/index",
+			"style": {
+				"navigationBarTitleText": "相册列表",
+				"enablePullDownRefresh": true
+			}		
+		}, {
+			"path": "pages/photo/index",
+			"style": {
+				"navigationBarTitleText": "相片",
+				"enablePullDownRefresh": false
+			}		
+		}, {
+			"path": "pages/yulu_list/index",
+			"style": {
+				"navigationBarTitleText": "语录列表",
+				"enablePullDownRefresh": true
+			}		
+		}, {
+			"path": "pages/yulu_detail/index",
+			"style": {
+				"navigationBarTitleText": "语录",
+				"enablePullDownRefresh": false
+			}		
+		}, {
+			"path": "pages/yigong_list/index",
+			"style": {
+				"navigationBarTitleText": "义工列表",
+				"enablePullDownRefresh": true
+			}		
+		}, {
+			"path": "pages/yigong_detail/index",
+			"style": {
+				"navigationBarTitleText": "义工详情",
+				"enablePullDownRefresh": false
+			}		
+		}, {
+			"path": "pages/dadian_list/index",
+			"style": {
+				"navigationBarTitleText": "大殿列表",
+				"enablePullDownRefresh": false
+			}		
+		}, {
+			"path": "pages/dadian_detail/index",
+			"style": {
+				"navigationBarTitleText": "大殿详情",
+				"enablePullDownRefresh": false
+			}		
+		}, {
+			"path": "pages/futian_list/index",
+			"style": {
+				"navigationBarTitleText": "福田列表",
+				"enablePullDownRefresh": false
+			}		
+		}, {
+			"path": "pages/futian_detail/index",
+			"style": {
+				"navigationBarTitleText": "福田详情",
+				"enablePullDownRefresh": false
+			}		
+		}, {
+			"path": "pages/selectGong/index",
+			"style": {
+				"navigationBarTitleText": "选择",
+				"enablePullDownRefresh": false
+			}		
+		}, {
+			"path": "pages/fahui_list/index",
+			"style": {
+				"navigationBarTitleText": "法会列表",
+				"enablePullDownRefresh": true
+			}			
+		}, {
+			"path": "pages/fahui_detail/index",
+			"style": {
+				"navigationBarTitleText": "法会详情",
+				"enablePullDownRefresh": false
+			}			
+		}, {
+			"path": "pages/foshi_list/index",
+			"style": {
+				"navigationBarTitleText": "佛事列表",
+				"enablePullDownRefresh": true
+			}			
+		}, {
+			"path": "pages/foshi_gonggao_detail/index",
+			"style": {
+				"navigationBarTitleText": "佛事公告详情",
+				"enablePullDownRefresh": false
+			}			
+		}, {
+			"path": "pages/foshi_detail/index",
+			"style": {
+				"navigationBarTitleText": "佛事详情",
+				"enablePullDownRefresh": false
+			}			
+		}, {
+			"path": "pages/yuyue_reg/index",
+			"style": {
+				"navigationBarTitleText": "预约登记",
+				"enablePullDownRefresh": false
+			}			
+		}, {
+			"path": "pages/yuyue_list/index",
+			"style": {
+				"navigationBarTitleText": "预约列表",
+				"enablePullDownRefresh": false
+			}			
+		},
+		{
+			"path" : "pages/test/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "测试",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/goods_list/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "商品列表",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/goods_detail/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "商品详情",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/order_confirm/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "确认订单",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/order_pay/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "确认支付",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/rixingyishan_list/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "日行一善列表",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/rixingyishan_detail/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "日行一善详情",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/dayi_list/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "佛法答疑",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/dayi_detail/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "问题详情",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/dayi_question/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "发布问题",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/dayi_answer/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "回答问题",
+				"enablePullDownRefresh" : false
+			}
+		},		
+		{
+			"path" : "pages/dayi_reply/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "回复评论",
+				"enablePullDownRefresh" : false
+			}
+		}
+
+
+
+	],
+	"globalStyle": {
+		"navigationStyle": "custom",
+		"navigationBarTextStyle": "black",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		
+		"app-plus": {
+			"background": "#efeff4"
+		}
+	},
+	// "tabBar": {
+	// 	"borderStyle": "white",
+	// 	"backgroundColor": "#fff",
+	// 	"color": "#555",
+	// 	"selectedColor": "#d81e06",
+	// 	"list": [{
+	// 			"text": "首页",
+	// 			"pagePath": "pages/index/index",
+	// 			"iconPath": "static/images/icon/shouye.png",
+	// 			"selectedIconPath": "static/images/icon/act/shouye.png"
+	// 		},
+	// 		{
+	// 			"text": "我的",
+	// 			"pagePath": "pages/my/index",
+	// 			"iconPath": "static/images/icon/yonghu.png",
+	// 			"selectedIconPath": "static/images/icon/act/yonghu.png"
+	// 		}
+	// 	]
+	// },
+	"condition": {
+	}
+
+}

@@ -1,0 +1,44 @@
+.item {
+/*    display: flex;
+    padding: 30rpx 30rpx  30rpx 30rpx; */
+    align-items: center;
+    font-size: 34rpx;
+     margin-bottom: 2rpx;
+     background-color: #ffffff;
+    /* box-shadow: 5px 5px 5px #e0e0e0; */
+}
+
+
+.head-def{
+	background-color: white;
+	height: 60rpx;
+	border-top-right-radius: 50rpx;
+	border-top-left-radius: 50rpx;
+	margin-top: -50rpx;
+	position: relative;
+}
+
+.head-def1{
+	height: 90rpx;
+	width: 100%;
+	margin-top: -130rpx;
+	position: relative;
+	margin-bottom: 60rpx;
+}
+
+.head-year{
+	margin-right: 10px;
+	width: 100rpx;
+	text-align: center;
+	border-radius: 10rpx;
+	color:white;
+}
+
+.backgroundJilu {
+  width: 100%;
+	padding-bottom: 20rpx;
+}
+
+
+
+
