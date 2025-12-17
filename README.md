@@ -1,4 +1,6 @@
-# 🏯 寺院引导宣传管理系统
+<div align="center"> 
+
+# 🏯寺院引导宣传管理系统</div>
 
 <div align="center">
 
@@ -156,7 +158,7 @@
 | SCSS | CSS预处理器 |
 | HBuilderX | 开发工具 |
 
-### 系统架构
+### 系统架构 
 
 ```
 ┌─────────────────────────────────────────────────┐
@@ -511,8 +513,27 @@ aliyun:
 ---
 
 ## 📸 系统截图
+<div align="center">
 
-> 💡 **提示**: 由于截图较多，建议访问[在线体验地址](#在线体验)查看实际效果
+![输入图片说明](picture/ScreenShot_2025-12-17_100257_491.png)
+
+![输入图片说明](picture/ScreenShot_2025-12-17_100313_148.png)
+
+![输入图片说明](picture/ScreenShot_2025-12-17_100319_436.png)
+
+![输入图片说明](picture/ScreenShot_2025-12-17_100324_553.png)
+
+![输入图片说明](picture/ScreenShot_2025-12-17_100329_688.png)
+
+![输入图片说明](picture/ScreenShot_2025-12-17_100335_801.png)
+
+![输入图片说明](picture/ScreenShot_2025-12-17_100339_739.png)
+
+![输入图片说明](picture/ScreenShot_2025-12-17_100344_586.png)
+
+![输入图片说明](picture/ScreenShot_2025-12-17_100354_391.png)
+
+</div>
 
 ---
 
